@@ -1,0 +1,80 @@
+{
+  "Day 1": [
+    {
+      "time": "09:00 - 10:00",
+      "title": "Opening Ceremony & Keynote Address",
+      "host": "Prime Minister of Malaysia",
+      "venue": "Main Hall, KLCC",
+      "type": "Keynote",
+      "description": "Official opening of the ASEAN Summit 2025, highlighting regional unity and economic vision for the next decade."
+    },
+    {
+      "time": "10:30 - 12:00",
+      "title": "Ministerial Roundtable: Digital Transformation in ASEAN",
+      "host": "ASEAN ICT Ministers",
+      "venue": "Conference Room A",
+      "type": "Ministerial",
+      "description": "Discussion on digital infrastructure, cybersecurity cooperation, and cross-border data governance."
+    },
+    {
+      "time": "14:00 - 16:00",
+      "title": "Economic Partnership Forum",
+      "host": "ASEAN Business Council",
+      "venue": "Ballroom 2",
+      "type": "Business",
+      "description": "Panel and networking session between business leaders from all ten member states."
+    }
+  ],
+  "Day 2": [
+    {
+      "time": "09:30 - 11:00",
+      "title": "Cultural Harmony Showcase",
+      "host": "ASEAN Cultural Committee",
+      "venue": "Plenary Hall",
+      "type": "Cultural",
+      "description": "A multimedia presentation celebrating ASEAN’s cultural diversity and shared heritage."
+    },
+    {
+      "time": "11:30 - 13:00",
+      "title": "Green Growth Dialogue",
+      "host": "Ministry of Environment, Singapore",
+      "venue": "Conference Room B",
+      "type": "Ministerial",
+      "description": "Exploring sustainable initiatives, renewable energy partnerships, and regional climate goals."
+    },
+    {
+      "time": "15:00 - 17:00",
+      "title": "Smart Cities Collaboration Workshop",
+      "host": "ASEAN Smart Cities Network",
+      "venue": "Innovation Hub",
+      "type": "Workshop",
+      "description": "Interactive workshop focusing on smart mobility, IoT solutions, and city-to-city partnerships."
+    }
+  ],
+  "Day 3": [
+    {
+      "time": "09:00 - 10:30",
+      "title": "Youth & Innovation Forum",
+      "host": "ASEAN Youth Council",
+      "venue": "Conference Room C",
+      "type": "Forum",
+      "description": "Showcasing young innovators and entrepreneurs driving ASEAN’s future economy."
+    },
+    {
+      "time": "11:00 - 12:30",
+      "title": "ASEAN Health and Resilience Panel",
+      "host": "ASEAN Health Ministers",
+      "venue": "Main Hall, KLCC",
+      "type": "Ministerial",
+      "description": "Strategies for regional health security and pandemic preparedness."
+    },
+    {
+      "time": "15:00 - 16:30",
+      "title": "Closing Ceremony & Cultural Gala",
+      "host": "ASEAN Secretariat",
+      "venue": "Plenary Hall",
+      "type": "Cultural",
+      "description": "Closing remarks and cultural performances by artists from each member country."
+    }
+  ]
+}

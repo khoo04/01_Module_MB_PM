@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "name": "Brunei Darussalam",
+    "flag": "media-files/countries/flag_brunei.png",
+    "delegates": 45,
+    "gdp_usd_billion": 15.3,
+    "population_million": 0.45,
+    "fact": "A high-income economy with strong energy exports.",
+    "tags": ["Founding Member"]
+  },
+  {
+    "id": 2,
+    "name": "Cambodia",
+    "flag": "media-files/countries/flag_cambodia.png",
+    "delegates": 62,
+    "gdp_usd_billion": 29.4,
+    "population_million": 17.3,
+    "fact": "Tourism and garment manufacturing drive Cambodia’s economy."
+  },
+  {
+    "id": 3,
+    "name": "Indonesia",
+    "flag": "media-files/countries/flag_indonesia.png",
+    "delegates": 120,
+    "gdp_usd_billion": 1315.0,
+    "population_million": 279,
+    "fact": "The largest ASEAN economy and the world's 4th most populous nation.",
+    "tags": ["Founding Member"]
+  },
+  {
+    "id": 4,
+    "name": "Lao PDR",
+    "flag": "media-files/countries/flag_laos.png",
+    "delegates": 40,
+    "gdp_usd_billion": 14.5,
+    "population_million": 7.6,
+    "fact": "Landlocked nation investing heavily in hydroelectric power exports."
+  },
+  {
+    "id": 5,
+    "name": "Malaysia",
+    "flag": "media-files/countries/flag_malaysia.png",
+    "delegates": 150,
+    "gdp_usd_billion": 440.0,
+    "population_million": 34,
+    "fact": "Host of ASEAN Summit 2025; diversified economy in services, manufacturing, and tech.",
+    "tags": ["Host Nation", "Founding Member"]
+  },
+  {
+    "id": 6,
+    "name": "Myanmar",
+    "flag": "media-files/countries/flag_myanmar.png",
+    "delegates": 55,
+    "gdp_usd_billion": 63.1,
+    "population_million": 54,
+    "fact": "Agriculture remains Myanmar’s economic backbone."
+  },
+  {
+    "id": 7,
+    "name": "Philippines",
+    "flag": "media-files/countries/flag_philippines.png",
+    "delegates": 98,
+    "gdp_usd_billion": 440.2,
+    "population_million": 114,
+    "fact": "Rapidly growing service and tech industries with a large youth population."
+  },
+  {
+    "id": 8,
+    "name": "Singapore",
+    "flag": "media-files/countries/flag_singapore.png",
+    "delegates": 80,
+    "gdp_usd_billion": 500.0,
+    "population_million": 5.9,
+    "fact": "A global financial hub and founding member of ASEAN.",
+    "tags": ["Founding Member"]
+  },
+  {
+    "id": 9,
+    "name": "Thailand",
+    "flag": "media-files/countries/flag_thailand.png",
+    "delegates": 110,
+    "gdp_usd_billion": 560.0,
+    "population_million": 71,
+    "fact": "Strong tourism and automotive manufacturing sectors.",
+    "tags": ["Founding Member"]
+  },
+  {
+    "id": 10,
+    "name": "Viet Nam",
+    "flag": "media-files/countries/flag_vietnam.png",
+    "delegates": 105,
+    "gdp_usd_billion": 430.0,
+    "population_million": 100,
+    "fact": "Among the fastest-growing economies in Southeast Asia."
+  }
+]
